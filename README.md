@@ -3,6 +3,9 @@
 [![NeurIPS 2025](https://img.shields.io/badge/NeurIPS-2025-blue)](https://neurips.cc/)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10+-green)](https://www.python.org/)
 
+> [!TIP]
+> **🚀 New: [StatDetectGPT](https://github.com/Mamba413/StatDetectGPT) (JASA 2026+), the follow-up to AdaDetectGPT.** It replaces the B-spline witness function with a fine-tuned Transformer that scores each token in its full context. It does not need to know which LLM wrote the text, and it returns a p-value with type-I error control. [Try it online](https://huggingface.co/spaces/stats-powered-ai/StatDetectLLM), no installation needed.
+
 This repository contains the implementation of [**AdaDetectGPT: Adaptive Detection of LLM-Generated Text with Statistical Guarantees**](https://arxiv.org/abs/2510.01268), presented at NeurIPS 2025. Our method provides adaptive detection of LLM-generated text with statistical guarantees. We build upon and extend code from [Fast-DetectGPT](https://github.com/baoguangsheng/fast-detect-gpt).
 
 ## 📋 Overview
